@@ -1,10 +1,10 @@
 {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "description": "Command line interface to LiveKit",
     "homepage": "https://github.com/livekit/livekit-cli",
     "license": "Apache",
-    "url": "https://github.com/livekit/livekit-cli/releases/download/v3.0.0/lk_3.0.0_windows_amd64.zip",
-    "hash": "927bf7068e1eb2493870753e1db9b918fb0c2820c4d289df6b636ac9763fc1b4",
+    "url": "https://github.com/livekit/livekit-cli/releases/download/v3.0.1/lk_3.0.1_windows_amd64.zip",
+    "hash": "8aff1e9d8d7d2c6b70ffeafd5cfc07b26fdd533e31384480b29c0421be9166ce",
     "bin": "lk.exe",
     "checkver": "github",
     "autoupdate": {
